@@ -4,3 +4,4 @@ version_2021/
 poo_eisi/
 venv/
 evaluation/*_correction.ipynb
+.vscode/settings.json
